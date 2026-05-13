@@ -1,0 +1,22 @@
+[
+  {"model": "training.exercise", "pk": 1, "fields": {"name": "Press de banca", "muscle_group": "Pecho", "description": "Ejercicio básico de empuje para pecho."}},
+  {"model": "training.exercise", "pk": 2, "fields": {"name": "Press inclinado con mancuernas", "muscle_group": "Pecho", "description": "Ejercicio de empuje para pecho superior."}},
+  {"model": "training.exercise", "pk": 3, "fields": {"name": "Fondos en paralelas", "muscle_group": "Pecho", "description": "Ejercicio de empuje para pecho y tríceps."}},
+  {"model": "training.exercise", "pk": 4, "fields": {"name": "Press militar", "muscle_group": "Hombros", "description": "Ejercicio básico de empuje para hombros."}},
+  {"model": "training.exercise", "pk": 5, "fields": {"name": "Elevaciones laterales", "muscle_group": "Hombros", "description": "Ejercicio de aislamiento para hombros."}},
+  {"model": "training.exercise", "pk": 6, "fields": {"name": "Extensiones de tríceps en polea", "muscle_group": "Tríceps", "description": "Ejercicio de aislamiento para tríceps."}},
+  {"model": "training.exercise", "pk": 7, "fields": {"name": "Press francés", "muscle_group": "Tríceps", "description": "Ejercicio de aislamiento para tríceps."}},
+  {"model": "training.exercise", "pk": 8, "fields": {"name": "Dominadas", "muscle_group": "Espalda", "description": "Ejercicio básico de jalón para espalda."}},
+  {"model": "training.exercise", "pk": 9, "fields": {"name": "Remo con barra", "muscle_group": "Espalda", "description": "Ejercicio básico de jalón para espalda media."}},
+  {"model": "training.exercise", "pk": 10, "fields": {"name": "Jalón al pecho", "muscle_group": "Espalda", "description": "Ejercicio de jalón para espalda."}},
+  {"model": "training.exercise", "pk": 11, "fields": {"name": "Curl de bíceps con barra", "muscle_group": "Bíceps", "description": "Ejercicio básico de aislamiento para bíceps."}},
+  {"model": "training.exercise", "pk": 12, "fields": {"name": "Curl martillo", "muscle_group": "Bíceps", "description": "Ejercicio de aislamiento para bíceps y antebrazo."}},
+  {"model": "training.exercise", "pk": 13, "fields": {"name": "Sentadilla", "muscle_group": "Piernas", "description": "Ejercicio básico de empuje para piernas."}},
+  {"model": "training.exercise", "pk": 14, "fields": {"name": "Prensa de piernas", "muscle_group": "Piernas", "description": "Ejercicio de empuje para cuádriceps."}},
+  {"model": "training.exercise", "pk": 15, "fields": {"name": "Peso muerto rumano", "muscle_group": "Piernas", "description": "Ejercicio de jalón para isquiotibiales y glúteos."}},
+  {"model": "training.exercise", "pk": 16, "fields": {"name": "Zancadas", "muscle_group": "Piernas", "description": "Ejercicio de empuje para piernas y glúteos."}},
+  {"model": "training.exercise", "pk": 17, "fields": {"name": "Peso muerto", "muscle_group": "Espalda", "description": "Ejercicio compuesto para espalda baja y piernas."}},
+  {"model": "training.exercise", "pk": 18, "fields": {"name": "Plancha", "muscle_group": "Core", "description": "Ejercicio isométrico para core."}},
+  {"model": "training.exercise", "pk": 19, "fields": {"name": "Abdominales", "muscle_group": "Core", "description": "Ejercicio básico para core."}},
+  {"model": "training.exercise", "pk": 20, "fields": {"name": "Hip thrust", "muscle_group": "Glúteos", "description": "Ejercicio de empuje para glúteos."}}
+]
